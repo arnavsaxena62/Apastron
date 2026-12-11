@@ -1,6 +1,9 @@
 version: 1
 project:
-  title: Astro Paper Recreations
+  title: Apastron
+  description: Exploration in data science adjacent astronomy
+  authors:
+    - name: Arnav Saxena
   toc:
     - file: index.md
     - pattern: "**/*.ipynb"
@@ -9,4 +12,7 @@ project:
     - "**/.ipynb_checkpoints/**"
     - "_build/**"
 site:
+  title: Apastron
   template: book-theme
+  options:
+    logo_text: Apastron

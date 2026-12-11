@@ -1,3 +1,4 @@
-# Astro Paper Recreations
+# Astro playground
 
-Recreations of astrophysics papers, with code and explanations.
+Exploration in data science adjacent astronomy
+by Arnav Saxena
