@@ -1,0 +1,12 @@
+version: 1
+project:
+  title: Astro Paper Recreations
+  toc:
+    - file: index.md
+    - pattern: "**/*.ipynb"
+  exclude:
+    - README.md
+    - "**/.ipynb_checkpoints/**"
+    - "_build/**"
+site:
+  template: book-theme
