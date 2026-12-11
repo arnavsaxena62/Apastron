@@ -5,10 +5,9 @@ project:
   authors:
     - name: Arnav Saxena
   toc:
-    - file: index.md
+    - file: README.md
     - pattern: "**/*.ipynb"
   exclude:
-    - README.md
     - "**/.ipynb_checkpoints/**"
     - "_build/**"
 site:
