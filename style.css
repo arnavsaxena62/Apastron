@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap");
+
+/* Typography */
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Space Grotesk", "Inter", system-ui, sans-serif;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+h2 {
+  margin-top: 2.5rem;
+}
+
+/* Code */
+code, pre, kbd, samp {
+  font-family: "cascadia code", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 1em;
+}
+
+pre {
+  line-height: 1.55;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95em;
+}
+
+th {
+  text-align: left;
+  font-weight: 600;
+}
+
+td, th {
+  padding: 0.5rem 0.75rem;
+}
+
+/* Figures */
+img {
+  border-radius: 8px;
+}
+
+figure {
+  margin: 1.5rem 0;
+}
+
+figcaption {
+  font-size: 0.9em;
+  opacity: 0.75;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Search popup: blur the page instead of tinting it */
+[data-headlessui-portal] [aria-hidden="true"].fixed,
+[data-radix-portal] [data-state="open"][aria-hidden="true"],
+div.fixed.inset-0[aria-hidden="true"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}

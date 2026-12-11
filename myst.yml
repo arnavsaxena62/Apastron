@@ -16,3 +16,5 @@ site:
   template: book-theme
   options:
     logo_text: Apastron
+    folders: true
+    style: ./style.css  
