@@ -1,6 +1,6 @@
 # Apastron
 
-A playground for data science in astronomy — and for general exploration and curiosity.
+A playground for data science in astronomy, and for general exploration and curiosity.
 
 This is a growing collection of experiments: poking at public datasets, visualizing patterns, testing ideas, and following whatever seems interesting at the time. Some threads turn into a proper analysis, others are just a plot and a question. Nothing here is meant to be a finished result.
 
